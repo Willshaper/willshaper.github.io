@@ -3,17 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Willshaper's project pages</title>
-<meta name="description" content="Small personal tools and reference pages, mostly for the Minecraft modpack GregTech: New Horizons.">
+<title>Willshaper's projects</title>
+<meta name="description" content="Minecraft mods, small personal tools and reference pages, mostly for the Minecraft modpack GregTech: New Horizons.">
 <style>
   :root {
     --bg: #f4f5f8; --panel: #ffffff; --border: #d8dbe4;
     --text: #1b1e27; --muted: #5b6075; --link: #1f6fb8;
+    --tag-bg: #e8eef7; --tag-text: #2b4c75;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --bg: #14171c; --panel: #1c2128; --border: #2d343d;
       --text: #e6e9ee; --muted: #8a94a3; --link: #6aaee8;
+      --tag-bg: #22303f; --tag-text: #a9c7e8;
     }
   }
   * { box-sizing: border-box; }
@@ -22,42 +24,92 @@
   main { max-width: 720px; margin: 0 auto; padding: 32px 16px 48px; }
   h1 { margin: 0 0 6px; font-size: 1.5rem; }
   .intro { margin: 0 0 24px; color: var(--muted); }
+  section { margin-bottom: 28px; }
+  section > h2 { margin: 0 0 4px; font-size: 1.2rem; }
+  section > p { margin: 0 0 14px; color: var(--muted); }
   ul { list-style: none; margin: 0; padding: 0; }
   li { background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
        padding: 14px 16px; margin-bottom: 12px; }
-  li h2 { margin: 0 0 4px; font-size: 1.05rem; }
+  li h3 { margin: 0 0 4px; font-size: 1.05rem; }
   li p { margin: 0 0 6px; }
   a { color: var(--link); }
-  .src { font-size: 0.85rem; }
+  .tag { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px;
+         background: var(--tag-bg); color: var(--tag-text); font-size: 0.75rem; font-weight: 600;
+         vertical-align: 2px; }
+  .links { font-size: 0.85rem; }
+  .links a + a { margin-left: 14px; }
   footer { margin-top: 28px; font-size: 0.85rem; color: var(--muted); }
 </style>
 </head>
 <body>
 <main>
-  <h1>Willshaper's project pages</h1>
-  <p class="intro">Small personal tools and reference pages, mostly for the Minecraft modpack GregTech: New Horizons. Each page runs entirely in your browser, and its source code is on GitHub.</p>
-  <ul>
-    <li>
-      <h2><a href="GTNH-Stuff/">GTNH Useful Info</a></h2>
-      <p>Searchable reference notes for GregTech: New Horizons.</p>
-      <a class="src" href="https://github.com/Willshaper/GTNH-Stuff">Source code</a>
-    </li>
-    <li>
-      <h2><a href="GTNH-Platline-Level-Maintained/">Platline Level Maintained</a></h2>
-      <p>A checklist for setting up the GregTech: New Horizons Platline on Level Maintained mode: required machines, circuit configs and recipes.</p>
-      <a class="src" href="https://github.com/Willshaper/GTNH-Platline-Level-Maintained">Source code</a>
-    </li>
-    <li>
-      <h2><a href="opis-teleport-helper/">Opis Teleport Helper</a></h2>
-      <p>Turns a row from the in-game /opis Forced Chunks list into /cofh tpx teleport commands for Minecraft.</p>
-      <a class="src" href="https://github.com/Willshaper/opis-teleport-helper">Source code</a>
-    </li>
-    <li>
-      <h2><a href="Royalroad-RSS-Builder/">RoyalRoad RSS Builder (unofficial)</a></h2>
-      <p>Builds one combined RSS feed from a list of Royal Road fictions. Not affiliated with Royal Road.</p>
-      <a class="src" href="https://github.com/Willshaper/Royalroad-RSS-Builder">Source code</a>
-    </li>
-  </ul>
+  <h1>Willshaper's projects</h1>
+  <p class="intro">Minecraft mods, small personal tools and reference pages, mostly for the Minecraft modpack GregTech: New Horizons.</p>
+
+  <section>
+    <h2>GTNH mods</h2>
+    <p>Mods for GregTech: New Horizons (Minecraft 1.7.10). Client-side mods work on any server; server-side mods go on the server, and clients don't need them. Each download page says which GTNH version a release is for.</p>
+    <ul>
+      <li>
+        <h3><a href="https://github.com/Willshaper/BetterQuesting-Tweaks-NH">BetterQuesting Tweaks</a><span class="tag">Client-side</span></h3>
+        <p>Additions to the BetterQuesting quest book: drag chapters into your own order, hide the chapters you've completed, list only the chapters you've reached even in View Mode, and have quest item slots skip the items NEI hides and show your NEI favorites.</p>
+        <span class="links"><a href="https://github.com/Willshaper/BetterQuesting-Tweaks-NH/releases/latest">Download</a><a href="https://github.com/Willshaper/BetterQuesting-Tweaks-NH">Source code</a></span>
+      </li>
+      <li>
+        <h3><a href="https://github.com/Willshaper/Todo-List-NH">Todo List</a><span class="tag">Client-side</span></h3>
+        <p>Todo lists shown on screen where you put them. Tasks can be item goals that tick themselves off, BetterQuesting quests, NEI recipes with their ingredients, or map waypoints.</p>
+        <span class="links"><a href="https://github.com/Willshaper/Todo-List-NH/releases/latest">Download</a><a href="https://github.com/Willshaper/Todo-List-NH">Source code</a></span>
+      </li>
+      <li>
+        <h3><a href="https://github.com/Willshaper/Radial-Menu">Radial Menu</a><span class="tag">Client-side</span></h3>
+        <p>A configurable radial menu: hold a key, point at a section and click to run a command, send a chat message, press a keybinding or open a submenu. Menus and icons are edited in game.</p>
+        <span class="links"><a href="https://github.com/Willshaper/Radial-Menu/releases/latest">Download</a><a href="https://github.com/Willshaper/Radial-Menu">Source code</a></span>
+      </li>
+      <li>
+        <h3><a href="https://github.com/Willshaper/Forestry-Analyzer">Forestry Beealyzer as a Tooltip</a><span class="tag">Client-side</span></h3>
+        <p>Hover a Forestry bee or tree and hold a key to see its full genome, the way the Beealyzer and Treealyzer show it, along with what it breeds into and what it's made from.</p>
+        <span class="links"><a href="https://github.com/Willshaper/Forestry-Analyzer/releases/latest">Download</a><a href="https://github.com/Willshaper/Forestry-Analyzer">Source code</a></span>
+      </li>
+      <li>
+        <h3><a href="https://github.com/Willshaper/ME-Output-Rate-NH">ME Output Rate</a><span class="tag">Server-side</span></h3>
+        <p>Sets the refresh time that newly placed GregTech Output Buses (ME) and Output Hatches (ME) start with, by command or in a config file.</p>
+        <span class="links"><a href="https://github.com/Willshaper/ME-Output-Rate-NH/releases/latest">Download</a><a href="https://github.com/Willshaper/ME-Output-Rate-NH">Source code</a></span>
+      </li>
+      <li>
+        <h3><a href="https://github.com/Willshaper/Reactor-Containment">Reactor Containment</a><span class="tag">Server-side</span></h3>
+        <p>IC2 nuclear reactors that overheat are held just below meltdown, or deleted, instead of exploding and wrecking the area around them.</p>
+        <span class="links"><a href="https://github.com/Willshaper/Reactor-Containment/releases/latest">Download</a><a href="https://github.com/Willshaper/Reactor-Containment">Source code</a></span>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Web pages</h2>
+    <p>Each page runs entirely in your browser, and its source code is on GitHub.</p>
+    <ul>
+      <li>
+        <h3><a href="GTNH-Stuff/">GTNH Useful Info</a></h3>
+        <p>Searchable reference notes for GregTech: New Horizons.</p>
+        <span class="links"><a href="https://github.com/Willshaper/GTNH-Stuff">Source code</a></span>
+      </li>
+      <li>
+        <h3><a href="GTNH-Platline-Level-Maintained/">Platline Level Maintained</a></h3>
+        <p>A checklist for setting up the GregTech: New Horizons Platline on Level Maintained mode: required machines, circuit configs and recipes.</p>
+        <span class="links"><a href="https://github.com/Willshaper/GTNH-Platline-Level-Maintained">Source code</a></span>
+      </li>
+      <li>
+        <h3><a href="opis-teleport-helper/">Opis Teleport Helper</a></h3>
+        <p>Turns a row from the in-game /opis Forced Chunks list into /cofh tpx teleport commands for Minecraft.</p>
+        <span class="links"><a href="https://github.com/Willshaper/opis-teleport-helper">Source code</a></span>
+      </li>
+      <li>
+        <h3><a href="Royalroad-RSS-Builder/">RoyalRoad RSS Builder (unofficial)</a></h3>
+        <p>Builds one combined RSS feed from a list of Royal Road fictions. Not affiliated with Royal Road.</p>
+        <span class="links"><a href="https://github.com/Willshaper/Royalroad-RSS-Builder">Source code</a></span>
+      </li>
+    </ul>
+  </section>
+
   <footer>By <a href="https://github.com/Willshaper">Willshaper</a> on GitHub.</footer>
 </main>
 </body>
